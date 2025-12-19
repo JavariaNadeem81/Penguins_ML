@@ -50,7 +50,7 @@ Model Evaluation
 
 Insights
 
-Mini Research Analysis (NEW)
+Mini Research Analysis 
 
 📊 Results
 
